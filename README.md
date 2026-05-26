@@ -1,2 +1,2 @@
 # biblioteca
-Pequeno sistema de Biblioteca na linguagem java, uso de ArrayList, com métodos e organizado em classes.
+Sistema simples, iniciante, de Biblioteca na linguagem java, com CRUD, uso de ArrayList, menu com uso de Switch Case, separado em métodos e classes.
